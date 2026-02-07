@@ -1,0 +1,228 @@
+*{ 
+    box-sizing: border-box;
+    margin: 0;
+   
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  
+}
+.row::after{
+content: "";
+clear: both;
+display: table;
+}
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+
+.cabecalho {
+    padding: 30px;
+    text-align: center;
+    height: 100px;
+    margin: 0px;
+    overflow: hidden;
+      background: linear-gradient(45deg, rgb(7, 54, 40), rgb(21, 143, 92), rgb(4, 75, 36), rgb(73, 160, 160), rgb(58, 58, 170), rgb(8, 61, 63));
+    background-size: 200% 200%;
+    animation: moverfundo 10s ease infinite;
+}
+   
+
+.gradient {
+    background: linear-gradient(45deg, rgb(7, 54, 40), rgb(21, 143, 92), rgb(4, 75, 36), rgb(73, 160, 160), rgb(58, 58, 170), rgb(8, 61, 63));
+    background-size: 400% 400%;
+    animation: moverfundo 10s ease infinite;
+    text-align: center;
+}
+@keyframes moverfundo {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 50% 100%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.gradient-text{
+    font-size: 50px;
+    text-align: center;
+    background: linear-gradient(45deg rgb(125, 230, 172), rgb(115, 233, 213), rgb(53, 99, 81),rgb(125, 194, 226));
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
+    animation: movertexto 10s ease infinite;
+}
+@keyframes movertexto {
+     0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 50% 100%;
+    }
+    100% {
+        background-position: 0% 50%;
+}
+   
+
+} 
+
+
+.cabecalho2 {
+    padding: 30px;
+    text-align: center;
+    background-color: #ffffff;
+    color: #001b22;
+    height: 100px;
+    margin: 0px;
+    overflow: hidden;
+   
+}
+.cabecalho-alt{
+   text-align: center;
+    background-color: #379461;
+    color:#fff;
+    height: 0px;
+    margin: 50px;
+    background-image: url(foto-site.webp);
+    
+}
+
+.Topo {
+    width: 100%;
+    height:auto;
+
+}
+
+.container {
+    max-width: 940px;
+    margin: auto;
+    overflow: auto;
+    padding: 100px;
+    background-color: #eeeeee;
+}
+.centro{
+    text-align: center;
+}
+
+
+.fita {
+    box-sizing: border-box;
+    background-color: #497543;
+    background-position: left;
+    margin-left: -10px;
+     border-radius: 3px;
+}
+
+.fita2 {
+    box-sizing: border-box;
+    background-color: #0d1410;
+    background-position: left;
+    margin-left: -10px;
+   padding: 5px;
+   border-radius: 5px;
+}
+.fita3 {
+    box-sizing: border-box;
+    background-color: #0d1410;
+    background-position: left;
+    margin-left: -10px;
+   padding: 5px;
+   
+}
+
+h3{
+    color: #ffffff;
+}
+p, tr, td{
+    margin-left: 20px;
+    margin: 20px;
+    color: #001b22;
+    
+}
+ul>li{
+    color: #001b22;
+    margin: 5px;
+
+}
+ul {
+    margin-bottom: 20px;
+}
+.espaco {
+    margin-bottom: 20px;
+
+}
+.conteudo{
+    text-align: right;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 100px;
+    text-transform: capitalize;
+}
+td, th {
+    text-align: left;
+    padding: 10px;
+    border: 1px solid #cacaca;
+}
+th{
+    background-color: #0d1410;
+    color: #ffffff;
+    padding: 12px;
+    text-transform: uppercase;
+    
+}
+
+
+.fita3{
+    background-color:#001b22;
+}
+tr:nth-child {
+    background-color: #ffffff;
+}
+tr:hover {
+    background-color: #d5cfff;
+    transition:0.6s;
+   
+}
+media only screen and (max-width: 768px) {
+    [class*="col-"] {
+        width: 100%;
+    }
+    .container{
+        padding: 15px;
+    }
+    .topo{
+        position: relative;
+        width: 100%;
+    }
+    .topo ul li,
+    .topo ul li.right {
+        float: none;
+    }
+}
+
